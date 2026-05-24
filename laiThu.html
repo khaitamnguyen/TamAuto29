@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dịch vụ - TamAuto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Tam<span> Auto</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Trang Chủ</a></li>
+                <li><a href="dongXe.html">Dòng Xe</a></li>
+                <li><a href="dichVu.html">Dịch Vụ</a></li>
+                <li><a href="lienHe.html">Liên Hệ</a></li>
+                <li><a href="lab.html">Lab thực hành</a></li>
+            </ul>
+             <div class="nav-buttons">
+                <a href="laiThu.html" class="btn-try">Đăng Ký Lái Thử</a>
+                <a href="dangNhap.html" class="btn-login">Đăng Nhập</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="test-drive" style="padding: 80px 10%; background: #fff; text-align: center;">
+    <h2>Đăng Ký Lái Thử</h2>
+    <br>
+    <hr>
+    <br>
+    <h3 style="margin-bottom: 30px;">Vui lòng điền thông tin.</h3>
+
+    <form class="test-drive-form">
+        <div class="form-group">
+            <input type="text" placeholder="Họ và tên">
+            <input type="tel" placeholder="Số điện thoại">
+        </div>
+        
+        <div class="form-group">
+            <select>
+                <option value="" disabled selected>Chọn dòng xe muốn lái thử</option>
+                <option value="porsche">Porsche 911 Turbo</option>
+                <option value="bmw">BMW 735i M Sport</option>
+                <option value="ferrari">Ferrari F8</option>
+                <option value="audi">Audi R8 Spyder</option>
+                <option value="mercedes">Mercedes G63 AMG</option>
+                <option value="rangrover">Volvo XC90</option>
+            </select>
+            <input type="datetime-local" title="Chọn thời gian lái thử">
+        </div>
+
+        <textarea placeholder="Ghi chú thêm (vị trí đón, yêu cầu đặc biệt...)" rows="4"></textarea>
+        
+        <button type="submit" class="btn-submit">Gửi Yêu Cầu Đăng Ký</button>
+    </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Tam Auto. All rights reserved</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
